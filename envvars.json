@@ -1,0 +1,50 @@
+{
+    "snd": {
+        "rsg": "cep2-eus-aep-snd-rg",
+        "asp": "cep2-eus-aep-snd-asp",
+        "spid": "cep2-aep-nonprod-sp",
+        "sslCa": "ca.crt",
+        "sslCertificate": "cert.pem",
+        "sslKey": "key.pem"
+    },
+    "dev": {
+        "rsg": "cep2-eus-aep-dev-rg",
+        "asp": "cep2-eus-aep-dev-asp",
+        "spid": "cep2-aep-nonprod-sp",
+        "sslCa": "ca.crt",
+        "sslCertificate": "cert.pem",
+        "sslKey": "key.pem",
+        "trustStore": "truststore.jks",
+        "keyStore": "keystore.jks"
+    },
+    "qa": {
+        "rsg": "cep2-eus-aep-qa-rg",
+        "asp": "cep2-eus-aep-qa-asp",
+        "spid": "cep2-aep-nonprod-sp",
+        "sslCa": "ca.crt",
+        "sslCertificate": "cert.pem",
+        "sslKey": "key.pem",
+        "trustStore": "truststore.jks",
+        "keyStore": "keystore.jks"
+    },
+    "stg": {
+        "rsg": "cep2-eus-aep-stg-rg",
+        "asp": "cep2-eus-aep-stg-asp",
+        "spid": "cep2-eus-aep-prod-sp",
+        "sslCa": "ca.crt",
+        "sslCertificate": "cert.pem",
+        "sslKey": "key.pem",
+        "trustStore": "truststore.jks",
+        "keyStore": "keystore.jks"
+    },
+    "prod": {
+        "rsg": "cep2-eus-aep-prod-rg",
+        "asp": "cep2-eus-aep-prod-asp",
+        "spid": "cep2-eus-aep-prod-sp",
+        "sslCa": "ca.crt",
+        "sslCertificate": "cert.pem",
+        "sslKey": "key.pem",
+        "trustStore": "truststore.jks",
+        "keyStore": "keystore.jks"
+    }
+}
